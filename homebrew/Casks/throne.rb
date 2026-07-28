@@ -1,9 +1,9 @@
 cask "throne" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.2.0-beta.1"
-  sha256 arm:   "f9a6af4d5ca874b384fd9d4b78139cd3068ba2848658c8faf746403ccd86b01f",
-         intel: "e13102debf093f0426cc27cda5e2c7b62df9a8327d18622a6e6215cecba22fc3"
+  version "1.2.1"
+  sha256 arm:   "0c9080458e83a3cfc163befbf916935caee07449b8712297ace6a11103c85f5f",
+         intel: "da4815f198ef2970a3d8167fc476e2c984ee92c6e742614bb37386238e18754b"
 
   url "https://github.com/throneproj/Throne/releases/download/#{version}/Throne-#{version}-macos-#{arch}.zip"
   name "Throne"

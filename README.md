@@ -436,19 +436,24 @@ EOF
         ```
     * Install [plugins, theme and StartPage search engine](/brave/plugins.md)
     * Import [uBlock Origin settings](/brave/ublock-settings.txt)
-2. Setup [Transmission](https://transmissionbt.com) [[:octocat:](https://github.com/transmission/transmission)]
+2. Setup [JDownloader 2](https://jdownloader.org)
+
+    ```zsh
+   brew install --cask jdownloader
+    ```
+3. Setup [Transmission](https://transmissionbt.com) [[:octocat:](https://github.com/transmission/transmission)]
 
     ```zsh
     brew install --cask transmission
     defaults import org.m0k.transmission $DOTPREFSDIR/transmission/conf.plist
     ```
-3. [🆓] Setup [Wi-Fi Explorer](https://intuitibits.com/products/wifi-explorer)
+4. [🆓] Setup [Wi-Fi Explorer Pro](https://intuitibits.com/products/wifi-explorer)
 
     ```zsh
     brew install --cask wifi-explorer
     defaults import com.intuitibits.wifiexplorerpro3 $DOTPREFSDIR/wifi-explorer/conf.plist
     ```
-4. Setup [Packet Sender](https://packetsender.com)
+5. Setup [Packet Sender](https://packetsender.com)
 
     ```zsh
     brew install packetsender
