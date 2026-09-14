@@ -1,9 +1,9 @@
 cask "bifrost" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "2.1.2"
-  sha256 arm:   "480920afb2b67ff733c7c0c2f981430ff0b15d221150891e4a34a6fb4d9855a9",
-         intel: "6fbf20f84a2a271b07573c8ad23aa3df07b2e844a9a68e9db8bdc4f53ebf310a"
+  version "2.1.4"
+  sha256 arm:   "b9edc029e6f9c7f8a2ec4f9ca66bcf6067fa40f7db876da7e9ceb38705ad2bb2",
+         intel: "8413708a68697806aeceb138c817c4906b6b444fcdf96d42f209c5dcda956591"
 
   url "https://github.com/zacharee/Bifrost/releases/download/#{version}/bifrost-#{version}-mac-#{arch}.zip"
   name "Bifrost"

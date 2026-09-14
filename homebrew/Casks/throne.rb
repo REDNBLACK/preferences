@@ -1,9 +1,9 @@
 cask "throne" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.2.1"
-  sha256 arm:   "0c9080458e83a3cfc163befbf916935caee07449b8712297ace6a11103c85f5f",
-         intel: "da4815f198ef2970a3d8167fc476e2c984ee92c6e742614bb37386238e18754b"
+  version "1.2.4"
+  sha256 arm:   "ef9fb2209088701e4926d3520712c6b6f737b81d8b6c40e139b7a913840f48eb",
+         intel: "09dc2b830d0967bd7dfb6028c6ed513ac82ed1aaf0082f4b2b5ec326b8636f8a"
 
   url "https://github.com/throneproj/Throne/releases/download/#{version}/Throne-#{version}-macos-#{arch}.zip"
   name "Throne"
@@ -17,19 +17,17 @@ cask "throne" do
 
   app "Throne/Throne.app", target: "Throne.app"
 
-  preflight do
-    system_command "xattr",
-               args: ["-d", "com.apple.quarantine", "#{staged_path}/Throne/Throne.app"],
-               sudo: false
+  preflight_steps do
+    run "xattr", args: ["-d", "com.apple.quarantine", "{{staged_path}}/Throne/Throne.app"]
   end
 
-  postflight do
-    set_ownership "#{appdir}/Throne.app/Contents/MacOS/ThroneCore", user: "root", group: "wheel"
-    set_permissions "#{appdir}/Throne.app/Contents/MacOS/ThroneCore", "u+w"
+  postflight_steps do
+    set_ownership "Throne.app/Contents/MacOS/ThroneCore", base: :appdir, user: "root", group: "wheel"
+    set_permissions "Throne.app/Contents/MacOS/ThroneCore", "u+w", base: :appdir
   end
 
-  uninstall_preflight do
-    set_ownership "#{appdir}/Throne.app/Contents/MacOS/ThroneCore"
+  uninstall_preflight_steps do
+    set_ownership "Throne.app/Contents/MacOS/ThroneCore", base: :appdir
   end
 
   uninstall quit: "Throne"

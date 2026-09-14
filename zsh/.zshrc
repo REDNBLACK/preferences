@@ -477,3 +477,6 @@ zinit snippet OMZP::docker/completions/_docker
 zinit ice blockf atpull'zinit creinstall -q .'
 zinit $ZINIT[LOAD_MODE] zsh-users/zsh-completions
 # ====================================================================================== #
+
+# bun completions
+[ -s "/Users/rb/.bun/_bun" ] && source "/Users/rb/.bun/_bun"

@@ -1,6 +1,6 @@
 cask "ktalk" do
-  version "3.6.0"
-  sha256 "b75396bc90f34d93fafd9ebba3aec327a0d250298afb958e36c85ac2ea65055a"
+  version "3.7.0"
+  sha256 "abf9dbfefa9bea6af201f0a82f156537cf05dcd65d3ffd7849917720ecf65768"
 
   url "https://app.ktalk.ru/system/dist/download/mac"
   name "Kontur Talk"

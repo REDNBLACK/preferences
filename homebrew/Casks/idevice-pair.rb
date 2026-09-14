@@ -1,6 +1,6 @@
 cask "idevice-pair" do
-  version "0.1.14"
-  sha256 "c510409552083b89ee4ab513d9d923c57013d16401260c525860243e5e158a84"
+  version "1.1.0"
+  sha256 "9ff54171dccdb0a9b0e72ec89e43a479823c53ee54c2121fe9f053cc2cb940ce"
 
   url "https://github.com/jkcoxson/idevice_pair/releases/download/v#{version}/idevice_pair--macos-universal.dmg"
   name "iDevice Pair"

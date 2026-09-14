@@ -464,6 +464,10 @@
 	<true/>
 	<key>NeverWarnAboutShortLivedSessions_253A9DE7-152C-41E9-B5A3-688AE70B1A42</key>
 	<true/>
+	<key>NeverWarnAboutShortLivedSessions_50157A3E-7F43-4DD8-B705-E3402CC5F829</key>
+	<true/>
+	<key>NeverWarnAboutShortLivedSessions_50157A3E-7F43-4DD8-B705-E3402CC5F829_selection</key>
+	<integer>0</integer>
 	<key>NeverWarnAboutShortLivedSessions_EE4A34AF-6B5C-4E75-8D8D-6DF8D45A19DA</key>
 	<true/>
 	<key>NeverWarnAboutShortLivedSessions_EE4A34AF-6B5C-4E75-8D8D-6DF8D45A19DA_selection</key>
@@ -488,7 +492,7 @@
 			<key>AWDS Window Option</key>
 			<string>No</string>
 			<key>Allow Title Reporting</key>
-			<false/>
+			<true/>
 			<key>Ambiguous Double Width</key>
 			<false/>
 			<key>Ansi 0 Color</key>
@@ -529,12 +533,16 @@
 			</dict>
 			<key>Ansi 12 Color</key>
 			<dict>
+				<key>Alpha Component</key>
+				<real>1</real>
 				<key>Blue Component</key>
 				<real>1</real>
+				<key>Color Space</key>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.0</real>
+				<real>0.34124520521329954</real>
 				<key>Red Component</key>
-				<real>0.0</real>
+				<real>0.29877870239011761</real>
 			</dict>
 			<key>Ansi 13 Color</key>
 			<dict>
@@ -583,12 +591,16 @@
 			</dict>
 			<key>Ansi 4 Color</key>
 			<dict>
+				<key>Alpha Component</key>
+				<real>1</real>
 				<key>Blue Component</key>
-				<real>0.69803921568627447</real>
+				<real>1</real>
+				<key>Color Space</key>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.0</real>
+				<real>0.33882541069965005</real>
 				<key>Red Component</key>
-				<real>0.0</real>
+				<real>0.25447212303026501</real>
 			</dict>
 			<key>Ansi 5 Color</key>
 			<dict>
@@ -657,13 +669,13 @@
 				<key>Alpha Component</key>
 				<real>0.5</real>
 				<key>Blue Component</key>
-				<real>0.0</real>
+				<real>0.14500156044960022</real>
 				<key>Color Space</key>
-				<string>sRGB</string>
+				<string>P3</string>
 				<key>Green Component</key>
-				<real>0.1491314172744751</real>
+				<real>0.25274839997291565</real>
 				<key>Red Component</key>
-				<real>1</real>
+				<real>0.91916567087173462</real>
 			</dict>
 			<key>Badge Text</key>
 			<string></string>
@@ -734,7 +746,7 @@
 			<key>Custom Command</key>
 			<string>No</string>
 			<key>Custom Directory</key>
-			<string>No</string>
+			<string>Recycle</string>
 			<key>Default Bookmark</key>
 			<string>No</string>
 			<key>Disable Printing</key>
@@ -833,7 +845,7 @@
 			<key>Non-ASCII Anti Aliased</key>
 			<true/>
 			<key>Normal Font</key>
-			<string>FiraCodeNFP-Reg 12</string>
+			<string>FiraCodeNFM-Ret 12</string>
 			<key>Open Toolbelt</key>
 			<false/>
 			<key>Option Key Sends</key>
@@ -842,6 +854,8 @@
 			<true/>
 			<key>Prompt Before Closing 2</key>
 			<integer>2</integer>
+			<key>Prompt Path Click Opens Navigator</key>
+			<true/>
 			<key>Reduce Flicker</key>
 			<false/>
 			<key>Right Option Key Sends</key>
@@ -851,7 +865,7 @@
 			<key>Screen</key>
 			<integer>-2</integer>
 			<key>Scrollback Lines</key>
-			<integer>1000</integer>
+			<integer>0</integer>
 			<key>Scrollback With Status Bar</key>
 			<false/>
 			<key>Scrollback in Alternate Screen</key>
@@ -1604,6 +1618,19 @@
 			</dict>
 			<key>Sync Title</key>
 			<false/>
+			<key>Tab Color</key>
+			<dict>
+				<key>Alpha Component</key>
+				<real>1</real>
+				<key>Blue Component</key>
+				<real>0.14500156044960022</real>
+				<key>Color Space</key>
+				<string>P3</string>
+				<key>Green Component</key>
+				<real>0.25274839997291565</real>
+				<key>Red Component</key>
+				<real>0.91916567087173462</real>
+			</dict>
 			<key>Tags</key>
 			<array/>
 			<key>Terminal Type</key>
@@ -1636,7 +1663,7 @@
 				</dict>
 			</array>
 			<key>Unlimited Scrollback</key>
-			<false/>
+			<true/>
 			<key>Use Bold Font</key>
 			<true/>
 			<key>Use Bright Bold</key>
@@ -1648,6 +1675,8 @@
 			<key>Use Italic Font</key>
 			<true/>
 			<key>Use Non-ASCII Font</key>
+			<false/>
+			<key>Use Tab Color</key>
 			<false/>
 			<key>Vertical Spacing</key>
 			<real>1</real>
