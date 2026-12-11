@@ -128,9 +128,13 @@ My shell and programms settings
         
         brew install yq htmlq
         ```
-    * [`afsctool` Apple File System Compression Tool](https://github.com/RJVB/afsctool)
+    * [`applesauce` Apple File System Compression Tool](https://github.com/Dr-Emann/applesauce)
         ```zsh
-        brew install afsctool
+        brew install Dr-Emann/homebrew-tap/applesauce
+        ```
+    * [`xattred` Apple Extended Attributes Viewer & Editor](https://eclecticlight.co/xattred-sandstrip-xattr-tools/)
+        ```zsh
+        brew install --cask xattred
         ```
     * [Correct errors in previous commands](https://github.com/nvbn/thefuck) (depends on `python`)
         ```zsh
@@ -411,10 +415,10 @@ EOF
     ```zsh
     brew install --cask onyx
     ```
-5. [💰] Setup [DaisyDisk](https://daisydiskapp.com)
+5. Setup [OpenDisk](https://opendisk.app) [[:octocat:](https://github.com/137137137/OpenDisk)]
 
     ```zsh
-    brew install --cask daisydisk
+    brew install --cask opendisk
     ```
 6. Setup [Wineskin](https://github.com/Gcenx/WineskinServer)
 
@@ -521,7 +525,7 @@ EOF
     ```zsh
     mas install 1037126344
     ```
-3. Setup [iMazing](https://imazing.com)
+3. Setup [iMazing](https://imazing.com) <!--id000000000000odr-->
 
     ```zsh
     brew install --cask imazing imazing-profile-editor
